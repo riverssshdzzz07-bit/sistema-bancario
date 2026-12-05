@@ -1,0 +1,17 @@
+# Entornos y artefactos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Pruebas y cachés
+.pytest_cache/
+.coverage
+
+# Bases de datos locales generadas al ejecutar o probar
+data/*.db
+data/*.db-journal
+data/*.db-wal
+*.db
