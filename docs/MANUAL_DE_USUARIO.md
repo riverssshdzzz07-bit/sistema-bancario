@@ -6,7 +6,7 @@ Bienvenido al **Sistema Bancario**, una aplicación de escritorio diseñada para
 
 ## Vista general de la pantalla
 
-Al abrir la aplicación (`python main.py`), la ventana **Operaciones bancarias** se divide en cuatro áreas principales:
+Al abrir la aplicación (`python Sistema_Bancario.py`), la ventana **Operaciones bancarias** se divide en cuatro áreas principales:
 
 1. **Abrir cuenta** (panel superior izquierdo).
 2. **Consultar cuenta** (panel superior derecho).

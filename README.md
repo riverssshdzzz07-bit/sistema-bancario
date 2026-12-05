@@ -14,7 +14,7 @@ Aplicación de escritorio orientada a objetos desarrollada en **Python**, **Tkin
 
 ```text
 sistema-bancario-tkinter/
-├── main.py                      # Punto de entrada de la aplicación gráfica
+├── Sistema_Bancario.py          # Punto de entrada de la aplicación gráfica
 ├── init_db.py                   # Script de inicialización y carga opcional de datos ficticios
 ├── .gitignore
 ├── README.md
@@ -40,7 +40,7 @@ sistema-bancario-tkinter/
 
 ## Inicio rápido
 
-1. **Inicializar la base de datos** (opcional, `main.py` también la inicializa automáticamente si no existe):
+1. **Inicializar la base de datos** (opcional, `Sistema_Bancario.py` también la inicializa automáticamente si no existe):
 
    ```bash
    python init_db.py
@@ -55,7 +55,7 @@ sistema-bancario-tkinter/
 2. **Ejecutar la aplicación**:
 
    ```bash
-   python main.py
+   python Sistema_Bancario.py
    ```
 
 3. **Ejecutar las pruebas automatizadas**:

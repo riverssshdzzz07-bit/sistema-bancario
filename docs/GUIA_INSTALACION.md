@@ -70,13 +70,13 @@ Este comando reinicia la base de datos e inserta dos cuentas de ejemplo:
 Desde la raíz del proyecto, ejecuta:
 
 ```bash
-python main.py
+python Sistema_Bancario.py
 ```
 
 También puedes especificar una ruta personalizada para la base de datos mediante `--db`:
 
 ```bash
-python main.py --db data/mi_banco.db
+python Sistema_Bancario.py --db data/mi_banco.db
 ```
 
 ---
