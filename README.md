@@ -1,4 +1,4 @@
-# Sistema Bancario de Escritorio (Tkinter + SQLite)
+# Sistema Bancario de Escritorio (Thinker + SQLite)
 
 Aplicación de escritorio orientada a objetos desarrollada en **Python**, **Thinker** y **SQLite** para gestionar apertura de cuentas, consulta de saldo, depósitos, retiros e historial persistente de movimientos, con interfaz oscura basada en **Navy Blue (`#202A44`)**.
 
